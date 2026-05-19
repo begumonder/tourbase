@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(Get-ChildItem \"C:\\\\Users\\\\Online\\\\tourbase\\\\lib\" -Recurse -File | ForEach-Object { $_.FullName.Replace\\(\"C:\\\\Users\\\\Online\\\\tourbase\\\\lib\\\\\", \"\"\\) })"
+    ]
+  }
+}

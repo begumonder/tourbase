@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(cd c:\\\\Users\\\\Online\\\\tourbase; flutter analyze 2>&1 | Where-Object { $_ -match \"^\\\\s+error\" } | Select-Object -First 20)"
+    ]
+  }
+}
